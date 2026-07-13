@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d8" for="edge" attr.name="osmid" attr.type="string" />
+  <key id="d7" for="edge" attr.name="travel_time" attr.type="string" />
+  <key id="d6" for="edge" attr.name="speed_kph" attr.type="string" />
+  <key id="d5" for="edge" attr.name="maxspeed" attr.type="string" />
+  <key id="d4" for="edge" attr.name="length" attr.type="string" />
+  <key id="d3" for="node" attr.name="street_count" attr.type="string" />
+  <key id="d2" for="node" attr.name="x" attr.type="string" />
+  <key id="d1" for="node" attr.name="y" attr.type="string" />
+  <key id="d0" for="graph" attr.name="crs" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="123456">
+      <data key="d1">12.9668</data>
+      <data key="d2">77.7499</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="234567">
+      <data key="d1">12.9754</data>
+      <data key="d2">77.6066</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="345678">
+      <data key="d1">12.9348</data>
+      <data key="d2">77.6247</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="456789">
+      <data key="d1">12.8489</data>
+      <data key="d2">77.6601</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="567890">
+      <data key="d1">12.9784</data>
+      <data key="d2">77.6408</data>
+      <data key="d3">2</data>
+    </node>
+    <edge source="123456" target="567890" id="0">
+      <data key="d4">12000</data>
+      <data key="d5">40</data>
+      <data key="d6">40.0</data>
+      <data key="d7">1080.0</data>
+      <data key="d8">1</data>
+    </edge>
+    <edge source="123456" target="345678" id="0">
+      <data key="d4">14000</data>
+      <data key="d5">45</data>
+      <data key="d6">45.0</data>
+      <data key="d7">1120.0</data>
+      <data key="d8">9</data>
+    </edge>
+    <edge source="234567" target="567890" id="0">
+      <data key="d4">5000</data>
+      <data key="d5">30</data>
+      <data key="d6">30.0</data>
+      <data key="d7">600.0</data>
+      <data key="d8">4</data>
+    </edge>
+    <edge source="234567" target="345678" id="0">
+      <data key="d4">6000</data>
+      <data key="d5">35</data>
+      <data key="d6">35.0</data>
+      <data key="d7">617.1428571428572</data>
+      <data key="d8">5</data>
+    </edge>
+    <edge source="345678" target="234567" id="0">
+      <data key="d4">6000</data>
+      <data key="d5">35</data>
+      <data key="d6">35.0</data>
+      <data key="d7">617.1428571428572</data>
+      <data key="d8">6</data>
+    </edge>
+    <edge source="345678" target="456789" id="0">
+      <data key="d4">15000</data>
+      <data key="d5">50</data>
+      <data key="d6">50.0</data>
+      <data key="d7">1080.0</data>
+      <data key="d8">7</data>
+    </edge>
+    <edge source="345678" target="123456" id="0">
+      <data key="d4">14000</data>
+      <data key="d5">45</data>
+      <data key="d6">45.0</data>
+      <data key="d7">1120.0</data>
+      <data key="d8">10</data>
+    </edge>
+    <edge source="456789" target="345678" id="0">
+      <data key="d4">15000</data>
+      <data key="d5">50</data>
+      <data key="d6">50.0</data>
+      <data key="d7">1080.0</data>
+      <data key="d8">8</data>
+    </edge>
+    <edge source="567890" target="123456" id="0">
+      <data key="d4">12000</data>
+      <data key="d5">40</data>
+      <data key="d6">40.0</data>
+      <data key="d7">1080.0</data>
+      <data key="d8">2</data>
+    </edge>
+    <edge source="567890" target="234567" id="0">
+      <data key="d4">5000</data>
+      <data key="d5">30</data>
+      <data key="d6">30.0</data>
+      <data key="d7">600.0</data>
+      <data key="d8">3</data>
+    </edge>
+    <data key="d0">epsg:4326</data>
+  </graph>
+</graphml>

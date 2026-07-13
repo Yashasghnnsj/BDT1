@@ -1,0 +1,336 @@
+{
+  "weekday_congestion": [
+    {
+      "day": 1,
+      "avg_congestion": 81.42
+    },
+    {
+      "day": 2,
+      "avg_congestion": 80.33
+    },
+    {
+      "day": 3,
+      "avg_congestion": 81.28
+    },
+    {
+      "day": 4,
+      "avg_congestion": 81.15
+    },
+    {
+      "day": 5,
+      "avg_congestion": 80.27
+    },
+    {
+      "day": 6,
+      "avg_congestion": 80.28
+    },
+    {
+      "day": 7,
+      "avg_congestion": 81.02
+    }
+  ],
+  "top_roads": [
+    {
+      "Area": "Koramangala",
+      "Road": "Sony World Junction",
+      "avg_congestion": 94.13
+    },
+    {
+      "Area": "Koramangala",
+      "Road": "Sarjapur Road",
+      "avg_congestion": 93.85
+    },
+    {
+      "Area": "M.G. Road",
+      "Road": "Anil Kumble Circle",
+      "avg_congestion": 90.78
+    },
+    {
+      "Area": "M.G. Road",
+      "Road": "Trinity Circle",
+      "avg_congestion": 90.37
+    },
+    {
+      "Area": "Indiranagar",
+      "Road": "CMH Road",
+      "avg_congestion": 88.18
+    },
+    {
+      "Area": "Indiranagar",
+      "Road": "100 Feet Road",
+      "avg_congestion": 87.11
+    },
+    {
+      "Area": "Hebbal",
+      "Road": "Hebbal Flyover",
+      "avg_congestion": 80.66
+    },
+    {
+      "Area": "Hebbal",
+      "Road": "Ballari Road",
+      "avg_congestion": 79.51
+    },
+    {
+      "Area": "Jayanagar",
+      "Road": "South End Circle",
+      "avg_congestion": 77.28
+    },
+    {
+      "Area": "Jayanagar",
+      "Road": "Jayanagar 4th Block",
+      "avg_congestion": 76.71
+    }
+  ],
+  "env_trend": [
+    {
+      "month": 1,
+      "avg_env": 107.66
+    },
+    {
+      "month": 2,
+      "avg_env": 108.3
+    },
+    {
+      "month": 3,
+      "avg_env": 109.03
+    },
+    {
+      "month": 4,
+      "avg_env": 109.15
+    },
+    {
+      "month": 5,
+      "avg_env": 107.85
+    },
+    {
+      "month": 6,
+      "avg_env": 109.48
+    },
+    {
+      "month": 7,
+      "avg_env": 107.75
+    },
+    {
+      "month": 8,
+      "avg_env": 109.01
+    },
+    {
+      "month": 9,
+      "avg_env": 108.17
+    },
+    {
+      "month": 10,
+      "avg_env": 108.76
+    },
+    {
+      "month": 11,
+      "avg_env": 108.61
+    },
+    {
+      "month": 12,
+      "avg_env": 107.9
+    }
+  ],
+  "volume_trend": [
+    {
+      "month": 1,
+      "avg_volume": 28830.0
+    },
+    {
+      "month": 2,
+      "avg_volume": 29148.0
+    },
+    {
+      "month": 3,
+      "avg_volume": 29516.0
+    },
+    {
+      "month": 4,
+      "avg_volume": 29574.0
+    },
+    {
+      "month": 5,
+      "avg_volume": 28927.0
+    },
+    {
+      "month": 6,
+      "avg_volume": 29742.0
+    },
+    {
+      "month": 7,
+      "avg_volume": 28875.0
+    },
+    {
+      "month": 8,
+      "avg_volume": 29504.0
+    },
+    {
+      "month": 9,
+      "avg_volume": 29083.0
+    },
+    {
+      "month": 10,
+      "avg_volume": 29381.0
+    },
+    {
+      "month": 11,
+      "avg_volume": 29303.0
+    },
+    {
+      "month": 12,
+      "avg_volume": 28952.0
+    }
+  ],
+  "area_congestion": [
+    {
+      "area": "Koramangala",
+      "avg_congestion": 93.99
+    },
+    {
+      "area": "M.G. Road",
+      "avg_congestion": 90.58
+    },
+    {
+      "area": "Indiranagar",
+      "avg_congestion": 87.64
+    },
+    {
+      "area": "Hebbal",
+      "avg_congestion": 80.09
+    },
+    {
+      "area": "Jayanagar",
+      "avg_congestion": 77.0
+    },
+    {
+      "area": "Whitefield",
+      "avg_congestion": 69.05
+    },
+    {
+      "area": "Yeshwanthpur",
+      "avg_congestion": 62.37
+    },
+    {
+      "area": "Electronic City",
+      "avg_congestion": 54.45
+    }
+  ],
+  "weather_impact": [
+    {
+      "weather": "Windy",
+      "avg_congestion": 82.37
+    },
+    {
+      "weather": "Fog",
+      "avg_congestion": 81.61
+    },
+    {
+      "weather": "Clear",
+      "avg_congestion": 80.72
+    },
+    {
+      "weather": "Rain",
+      "avg_congestion": 80.54
+    },
+    {
+      "weather": "Overcast",
+      "avg_congestion": 80.3
+    }
+  ],
+  "heatmap": {
+    "areas": [
+      "Electronic City",
+      "Hebbal",
+      "Indiranagar",
+      "Jayanagar",
+      "Koramangala",
+      "M.G. Road",
+      "Whitefield",
+      "Yeshwanthpur"
+    ],
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "data": [
+      [
+        56.82,
+        51.8,
+        55.0,
+        55.53,
+        51.67,
+        55.18,
+        56.59
+      ],
+      [
+        77.45,
+        82.7,
+        81.04,
+        81.81,
+        80.63,
+        77.8,
+        79.12
+      ],
+      [
+        87.88,
+        88.06,
+        87.79,
+        88.66,
+        87.56,
+        87.1,
+        86.46
+      ],
+      [
+        76.98,
+        75.38,
+        78.15,
+        76.5,
+        77.17,
+        78.8,
+        76.05
+      ],
+      [
+        93.98,
+        94.21,
+        94.56,
+        94.09,
+        93.28,
+        93.62,
+        94.09
+      ],
+      [
+        92.59,
+        88.09,
+        90.95,
+        92.5,
+        90.21,
+        89.6,
+        90.13
+      ],
+      [
+        70.67,
+        72.44,
+        68.65,
+        67.4,
+        68.59,
+        65.66,
+        70.31
+      ],
+      [
+        60.54,
+        61.09,
+        59.73,
+        62.11,
+        62.95,
+        64.59,
+        65.73
+      ]
+    ]
+  },
+  "last_updated": "2026-06-30T23:47:42.436354"
+}

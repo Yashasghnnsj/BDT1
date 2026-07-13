@@ -1,0 +1,146 @@
+{
+  "Indiranagar": {
+    "100 Feet Road": {
+      "Traffic Volume": 31957,
+      "Average Speed": 38.4,
+      "Travel Time Index": 1.40,
+      "Road Capacity Utilization": 95.7,
+      "Incident Reports": 2,
+      "Environmental Impact": 113.9
+    },
+    "CMH Road": {
+      "Traffic Volume": 32612,
+      "Average Speed": 38.9,
+      "Travel Time Index": 1.41,
+      "Road Capacity Utilization": 95.9,
+      "Incident Reports": 2,
+      "Environmental Impact": 115.2
+    }
+  },
+  "Whitefield": {
+    "ITPL Main Road": {
+      "Traffic Volume": 21866,
+      "Average Speed": 42.0,
+      "Travel Time Index": 1.30,
+      "Road Capacity Utilization": 88.3,
+      "Incident Reports": 1,
+      "Environmental Impact": 93.7
+    },
+    "Marathahalli Bridge": {
+      "Traffic Volume": 20773,
+      "Average Speed": 42.3,
+      "Travel Time Index": 1.29,
+      "Road Capacity Utilization": 85.5,
+      "Incident Reports": 1,
+      "Environmental Impact": 91.6
+    }
+  },
+  "Koramangala": {
+    "Sony World Junction": {
+      "Traffic Volume": 41471,
+      "Average Speed": 36.0,
+      "Travel Time Index": 1.47,
+      "Road Capacity Utilization": 97.5,
+      "Incident Reports": 2,
+      "Environmental Impact": 132.9
+    },
+    "Sarjapur Road": {
+      "Traffic Volume": 40190,
+      "Average Speed": 36.2,
+      "Travel Time Index": 1.47,
+      "Road Capacity Utilization": 97.4,
+      "Incident Reports": 2,
+      "Environmental Impact": 130.4
+    }
+  },
+  "M.G. Road": {
+    "Trinity Circle": {
+      "Traffic Volume": 35350,
+      "Average Speed": 37.7,
+      "Travel Time Index": 1.44,
+      "Road Capacity Utilization": 96.5,
+      "Incident Reports": 2,
+      "Environmental Impact": 120.7
+    },
+    "Anil Kumble Circle": {
+      "Traffic Volume": 35252,
+      "Average Speed": 37.4,
+      "Travel Time Index": 1.44,
+      "Road Capacity Utilization": 96.6,
+      "Incident Reports": 2,
+      "Environmental Impact": 120.5
+    }
+  },
+  "Jayanagar": {
+    "Jayanagar 4th Block": {
+      "Traffic Volume": 24496,
+      "Average Speed": 40.2,
+      "Travel Time Index": 1.35,
+      "Road Capacity Utilization": 91.5,
+      "Incident Reports": 1,
+      "Environmental Impact": 99.0
+    },
+    "South End Circle": {
+      "Traffic Volume": 24704,
+      "Average Speed": 39.4,
+      "Travel Time Index": 1.36,
+      "Road Capacity Utilization": 91.5,
+      "Incident Reports": 2,
+      "Environmental Impact": 99.4
+    }
+  },
+  "Hebbal": {
+    "Hebbal Flyover": {
+      "Traffic Volume": 26795,
+      "Average Speed": 40.3,
+      "Travel Time Index": 1.37,
+      "Road Capacity Utilization": 92.8,
+      "Incident Reports": 2,
+      "Environmental Impact": 103.6
+    },
+    "Ballari Road": {
+      "Traffic Volume": 26273,
+      "Average Speed": 40.0,
+      "Travel Time Index": 1.36,
+      "Road Capacity Utilization": 92.6,
+      "Incident Reports": 2,
+      "Environmental Impact": 102.6
+    }
+  },
+  "Yeshwanthpur": {
+    "Yeshwanthpur Circle": {
+      "Traffic Volume": 19277,
+      "Average Speed": 43.0,
+      "Travel Time Index": 1.27,
+      "Road Capacity Utilization": 82.6,
+      "Incident Reports": 1,
+      "Environmental Impact": 88.6
+    },
+    "Tumkur Road": {
+      "Traffic Volume": 18574,
+      "Average Speed": 44.0,
+      "Travel Time Index": 1.26,
+      "Road Capacity Utilization": 82.2,
+      "Incident Reports": 1,
+      "Environmental Impact": 87.2
+    }
+  },
+  "Electronic City": {
+    "Silk Board Junction": {
+      "Traffic Volume": 16135,
+      "Average Speed": 43.3,
+      "Travel Time Index": 1.23,
+      "Road Capacity Utilization": 74.9,
+      "Incident Reports": 1,
+      "Environmental Impact": 82.3
+    },
+    "Hosur Road": {
+      "Traffic Volume": 16557,
+      "Average Speed": 44.0,
+      "Travel Time Index": 1.23,
+      "Road Capacity Utilization": 77.6,
+      "Incident Reports": 1,
+      "Environmental Impact": 83.1
+    }
+  }
+}

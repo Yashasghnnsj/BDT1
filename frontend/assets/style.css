@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    background-color: #0E1117;
+    color: #E0E0E0;
+}
+
+.stApp {
+    background-color: #0E1117;
+}
+
+.sidebar .sidebar-content {
+    background-color: #1A1D24;
+}
+
+.kpi-card {
+    background-color: #1A1D24;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px 0;
+}
+.kpi-card h4 {
+    color: gray;
+    margin: 0 0 5px 0;
+}
+.kpi-card h2 {
+    margin: 0;
+}
+
+button {
+    background-color: #00E5FF !important;
+    color: #0E1117 !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
+button:hover {
+    background-color: #00C853 !important;
+}
+
+.stMetric {
+    color: #00E5FF;
+}
